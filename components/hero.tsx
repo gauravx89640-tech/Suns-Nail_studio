@@ -7,7 +7,7 @@ export function Hero() {
       <div className="bg-secondary flex items-center justify-center p-8 lg:p-16">
         <div className="max-w-lg">
           <h1 className="font-serif text-5xl lg:text-7xl font-bold text-foreground mb-6 leading-tight">
-            Where every<br />set shines.
+            Where every{" "}<br />set shines.
           </h1>
           <p className="text-foreground text-lg mb-8 leading-relaxed">
             Wilmington NC&apos;s private nail studio. No rush, no crowds — just you, Sun, and your best nails yet.

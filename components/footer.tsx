@@ -70,7 +70,7 @@ export function Footer() {
       {/* Copyright */}
       <div className="container mx-auto px-4 pb-8">
         <p className="text-center text-xs text-foreground">
-          © {new Date().getFullYear()} Sun&apos;s Nail Studio · Wilmington, NC. All rights reserved.
+          © {new Date().getFullYear()}{" "}Sun&apos;s Nail Studio · Wilmington, NC. All rights reserved.
         </p>
         <p className="text-center text-xs text-foreground mt-2">
           Designed by <a
