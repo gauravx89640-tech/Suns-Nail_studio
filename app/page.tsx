@@ -9,6 +9,7 @@ import { LogoDivider } from "@/components/logo-divider"
 import { Gallery } from "@/components/gallery"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { CTABanner } from "@/components/cta-banner"
+import { GiftCardSection } from "@/components/gift-card-section"
 
 export const metadata: Metadata = {
   title: "Sun's Nail Studio | Private Nail Salon in Wilmington, NC",
@@ -44,6 +45,7 @@ export default function Home() {
       <LogoDivider />
       <Gallery />
       <TestimonialsSection />
+      <GiftCardSection />
       <CTABanner />
     </SiteLayout>
   )

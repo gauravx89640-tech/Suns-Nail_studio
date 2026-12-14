@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { ShoppingBag, Menu, X } from "lucide-react"
 import { useState } from "react"
+import { giftCardUrl } from "@/lib/links"
 
 const bookingUrl = 'https://book.squareup.com/appointments/2v0g4kbfw7z3yp/location/B81EE45QM57NE/services';
 
@@ -79,6 +80,15 @@ export function Header({ currentPage = "home" }: HeaderProps) {
               </Link>
             )
           })}
+          <a
+            href={giftCardUrl}
+            target="_blank"
+            rel="noopener"
+            className="hover:text-accent transition-colors relative group"
+          >
+            Gift Cards
+            <span className="absolute bottom-0 left-0 h-0.5 bg-accent transition-all w-0 group-hover:w-full" />
+          </a>
         </nav>
 
         {/* Mobile Navigation Menu */}
@@ -98,6 +108,15 @@ export function Header({ currentPage = "home" }: HeaderProps) {
                   </Link>
                 )
               })}
+              <a
+                href={giftCardUrl}
+                target="_blank"
+                rel="noopener"
+                className="text-center py-2 text-lg font-medium transition-colors text-foreground hover:text-accent"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Gift Cards
+              </a>
               <Link
                 href={bookingUrl}
                 className="mx-auto mt-2 px-6 py-3 bg-[#B8922E] text-white rounded-full font-bold uppercase text-sm tracking-wide hover:bg-[#9E7924] transition-all"

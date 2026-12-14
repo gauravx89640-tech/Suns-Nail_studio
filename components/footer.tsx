@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { giftCardUrl } from "@/lib/links"
 
 export function Footer() {
   return (
@@ -27,6 +28,17 @@ export function Footer() {
               <span className="font-semibold">Email: </span>
               <a href="mailto:sun@sunsnailstudio.com" className="hover:text-accent transition-colors">
                 sun@sunsnailstudio.com
+              </a>
+            </p>
+            <p className="text-sm text-foreground mt-2">
+              <span className="font-semibold">Gift Cards: </span>
+              <a
+                href={giftCardUrl}
+                target="_blank"
+                rel="noopener"
+                className="hover:text-accent transition-colors underline underline-offset-2"
+              >
+                Buy a gift card
               </a>
             </p>
           </div>
